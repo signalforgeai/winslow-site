@@ -60,7 +60,16 @@ h1{margin:0 0 20px;font-weight:400;font-size:clamp(34px,4.4vw,56px);line-height:
 .qs p{margin:8px 0 0;font-size:16px;color:var(--text)}
 footer{padding:22px 0 36px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:14px;color:var(--muted)}
 footer b{color:var(--wood);letter-spacing:.04em}
-@media(max-width:600px){.row{grid-template-columns:48px minmax(0,1fr) auto;font-size:14px}.log{padding:20px}}
+.sub{margin:0 0 14px;font-size:clamp(20px,2vw,24px);line-height:1.35;color:var(--wood)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+[hidden]{display:none!important}
+@media(max-width:600px){.row{grid-template-columns:48px minmax(0,1fr) auto;font-size:14px}.log{padding:20px}
+.topbar a{display:none}
+header{flex-wrap:nowrap;padding:16px 0}
+.logo{font-size:24px}
+nav a:not(.btn){display:none}
+nav .btn{padding:11px 16px;font-size:15px}
+.hero{padding:32px 0 48px}}
 </style>
 </head>
 <body>
@@ -74,15 +83,20 @@ footer b{color:var(--wood);letter-spacing:.04em}
 <a href="#how">How it works</a>
 <a href="#letter">About us</a>
 <a class="btn copper" href="#early">Get early access</a>
+<a class="btn wood demo-call" href="tel:[DEMO_NUMBER]" hidden>Call our demo line</a>
 </nav>
 </header>
 
 <section class="hero">
 <div>
 <span class="soon">Launching soon</span>
-<h1 class="serif">Somebody always picks up your phone at night.</h1>
-<p class="lead">Winslow answers your after-hours calls, tells a real emergency from a morning job, and keeps calling your on-call plumber until he says yes. In the morning you get the whole night on one page.</p>
+<h1 class="serif">Stop losing night jobs to voicemail.</h1>
+<p class="sub serif">Somebody always picks up your phone at night.</p>
+<p class="lead">Winslow answers after-hours calls, wakes your on-call plumber for real emergencies, and sends you the night on one page.</p>
+<div class="cta">
 <a class="btn wood" href="#early">Get early access</a>
+<a class="btn copper demo-call" href="tel:[DEMO_NUMBER]" hidden>Call our demo line</a>
+</div>
 </div>
 <div class="log">
 <div class="log-head"><b class="serif">Night log</b><span class="mono" style="font-size:14px;color:var(--muted)">sample</span></div>
@@ -115,8 +129,8 @@ footer b{color:var(--wood);letter-spacing:.04em}
 <h2 class="serif">A note from Val</h2>
 <div class="body serif">
 <p>I’m Val. I’ve worked night shifts on CNC machines, so I know what it’s like to work while everybody else sleeps.</p>
-<p>When I hit voicemail, I hang up and call the next company. Your customers do the same at 2 AM. Our small team called over a hundred Houston plumbers, and many of them never get a full night’s sleep. So we’re building Winslow.</p>
-<p>Every night call answered, your whole night on one page by morning. We’ll earn your trust again every month, and if something goes wrong, you’ll hear it from me first.</p>
+<p>At 2 AM a customer who hits voicemail calls the next company. Our small team called over a hundred Houston plumbers, so we’re building Winslow to answer every night call for you.</p>
+<p>If something goes wrong, you’ll hear it from me first.</p>
 </div>
 <p class="sign serif">— Val</p>
 </div>
