@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Winslow — night calls for Houston plumbers</title>
+<meta name="description" content="Winslow answers after-hours calls for Houston plumbing companies and keeps calling your on-call plumber until he takes the job. Launching soon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&family=Courier+Prime&display=swap" rel="stylesheet">
+<style>
+:root{--wood:#3A2416;--oak:#F1E6D3;--paper:#FAF3E6;--copper:#9A5420;--line:#C9AC84;--shadow:#E0CCA8;--text:#5A4535;--muted:#76604A;--gold:#C9A86A;--ok:#2F6B3F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--oak);color:var(--wood);font:17px/1.6 'Source Sans 3',system-ui,sans-serif}
+a{color:var(--wood)}a:hover{color:var(--copper)}
+.serif{font-family:'Libre Baskerville',Georgia,serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,5vw,48px)}
+.grain{background-color:var(--wood);color:var(--oak);background-image:repeating-linear-gradient(176deg,rgba(255,220,170,.05) 0 2px,transparent 2px 9px,rgba(0,0,0,.12) 9px 11px,transparent 11px 23px),repeating-linear-gradient(181deg,rgba(255,200,140,.04) 0 1px,transparent 1px 37px)}
+.topbar{font-size:14px;padding:9px clamp(16px,5vw,48px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.topbar a{color:var(--oak)}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;border-bottom:2px solid var(--wood)}
+.logo{font-weight:700;font-size:30px;letter-spacing:.04em}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:24px;font-weight:600;font-size:16px}
+nav a{text-decoration:none}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:4px}
+.btn.copper{background:var(--copper);color:var(--oak)}
+.btn.wood{background:var(--wood);color:var(--oak)}
+.btn:hover{opacity:.9;color:var(--oak)}
+.hero{display:flex;flex-wrap:wrap;gap:clamp(32px,5vw,72px);align-items:center;padding:56px 0 64px}
+.hero>div{flex:1 1 420px;min-width:0}
+h1{margin:0 0 20px;font-weight:400;font-size:clamp(34px,4.4vw,56px);line-height:1.12}
+.lead{margin:0 0 22px;font-size:19px;color:var(--text);max-width:520px}
+.soon{display:inline-block;margin-bottom:22px;font-size:15px;font-weight:700;color:var(--copper);border:1.5px solid var(--copper);padding:6px 12px;border-radius:4px}
+.log{background:var(--paper);border:1.5px solid var(--line);box-shadow:6px 6px 0 var(--shadow);padding:26px 28px}
+.log-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:2px solid var(--wood);padding-bottom:10px}
+.log-head b{font-size:19px}
+.mono{font-family:'Courier Prime',monospace}
+.row{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.row span:first-child{color:var(--muted)}
+.tag{font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:700;white-space:nowrap;color:var(--muted)}
+.tag.red{color:var(--copper)}.tag.ok{color:var(--ok)}
+.note{margin:14px 0 0;font-size:15px;color:var(--muted)}
+.how{padding:60px clamp(16px,5vw,48px)}
+.how h2{margin:0 0 32px;font-weight:400;font-size:clamp(28px,3vw,38px)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px}
+.steps div{border-top:2px solid var(--gold);padding-top:16px}
+.steps h3{margin:0;font-size:19px}
+.steps p{margin:10px 0 0;font-size:16px;color:#E6D5BC}
+.letter{display:flex;flex-wrap:wrap;gap:40px;padding:64px 0;border-bottom:2px solid var(--wood)}
+.letter .text{flex:1 1 440px;min-width:0}
+.letter h2,.early h2,.faq h2{margin:0;font-weight:400;font-size:clamp(28px,3vw,36px)}
+.letter .body{margin-top:18px;font-size:17px;line-height:1.75;color:#4A3424;max-width:620px}
+.letter .body p{margin:0 0 14px}
+.sign{margin:18px 0 0;font-style:italic;font-size:22px}
+.early{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between;padding:56px 0;border-bottom:2px solid var(--wood)}
+.early>div{flex:1 1 460px;min-width:0}
+.early p{margin:12px 0 0;color:var(--text)}
+.faq{padding:56px 0}
+.qs{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px 44px}
+.qs h3{margin:0;font-size:18px}
+.qs p{margin:8px 0 0;font-size:16px;color:var(--text)}
+footer{padding:22px 0 36px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:14px;color:var(--muted)}
+footer b{color:var(--wood);letter-spacing:.04em}
+@media(max-width:600px){.row{grid-template-columns:48px minmax(0,1fr) auto;font-size:14px}.log{padding:20px}}
+</style>
+</head>
+<body>
+
+<div class="grain topbar"><span>Launching soon for Houston plumbing companies</span><a href="mailto:serviceopsdesk27@gmail.com">serviceopsdesk27@gmail.com</a></div>
+
+<div class="wrap">
+<header>
+<div class="logo serif">WINSLOW</div>
+<nav>
+<a href="#how">How it works</a>
+<a href="#letter">About us</a>
+<a class="btn copper" href="#early">Get early access</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<span class="soon">Launching soon</span>
+<h1 class="serif">Somebody always picks up your phone at night.</h1>
+<p class="lead">Winslow answers your after-hours calls, tells a real emergency from a morning job, and keeps calling your on-call plumber until he says yes. In the morning you get the whole night on one page.</p>
+<a class="btn wood" href="#early">Get early access</a>
+</div>
+<div class="log">
+<div class="log-head"><b class="serif">Night log</b><span class="mono" style="font-size:14px;color:var(--muted)">sample</span></div>
+<div class="row mono"><span>2:07</span><span>Water through kitchen ceiling</span><span class="tag red">EMERGENCY</span></div>
+<div class="row mono"><span>2:10</span><span>Called Mike, on call — no answer</span><span class="tag">RETRY</span></div>
+<div class="row mono"><span>2:11</span><span>Mike pressed 1</span><span class="tag ok">TAKEN</span></div>
+<div class="row mono"><span>4:40</span><span>Slow drain, not urgent</span><span class="tag">BOOKED 8 AM</span></div>
+<div class="row mono"><span>5:15</span><span>Sales call, no job</span><span class="tag">NOTED</span></div>
+<div class="row mono"><span>7:00</span><span>Morning report to owner</span><span class="tag ok">SENT</span></div>
+<p class="note">This is how your morning report will look.</p>
+</div>
+</section>
+</div>
+
+<section id="how" class="grain how">
+<div class="wrap" style="padding:0">
+<h2 class="serif">How a night call will go</h2>
+<div class="steps">
+<div><h3 class="serif">We pick up</h3><p>Your number forwards to us after hours. Nobody hits a full voicemail box.</p></div>
+<div><h3 class="serif">We sort it</h3><p>Burst pipe or gas smell is an emergency. A dripping faucet waits for the morning. You set the rules.</p></div>
+<div><h3 class="serif">We wake the right man</h3><p>We call your on-call plumber until he presses 1. No answer? The next one, then you.</p></div>
+<div><h3 class="serif">You read the night</h3><p>At 7 AM you get every call on one page: who called, what happened, who took it.</p></div>
+</div>
+</div>
+</section>
+
+<div class="wrap">
+<section id="letter" class="letter">
+<div class="text">
+<h2 class="serif">A note from Val</h2>
+<div class="body serif">
+<p>I’m Val. I’ve worked night shifts on CNC machines, so I know what it’s like to work while everybody else sleeps.</p>
+<p>When I hit voicemail, I hang up and call the next company. Your customers do the same at 2 AM. Our small team called over a hundred Houston plumbers, and many of them never get a full night’s sleep. So we’re building Winslow.</p>
+<p>Every night call answered, your whole night on one page by morning. We’ll earn your trust again every month, and if something goes wrong, you’ll hear it from me first.</p>
+</div>
+<p class="sign serif">— Val</p>
+</div>
+</section>
+
+<section id="early" class="early">
+<div>
+<h2 class="serif">Be one of the first.</h2>
+<p>The first companies get two weeks free, and we set everything up. Keep your number. Write to me and I’ll call you back.</p>
+</div>
+<a class="btn copper" href="mailto:serviceopsdesk27@gmail.com?subject=Winslow%20early%20access">Email Val</a>
+</section>
+
+<section class="faq">
+<h2 class="serif">Fair questions</h2>
+<div class="qs">
+<div><h3>Is it a real person on the phone?</h3><p>No. It’s an assistant, and it says so in the first seconds of every call. People trust honest help.</p></div>
+<div><h3>Do I need a new number?</h3><p>No. Your number stays yours. After hours it forwards to us, and you can switch that off any time.</p></div>
+<div><h3>What if nobody takes the job?</h3><p>We call the next plumber on your list, then you. Every attempt goes in the morning log.</p></div>
+<div><h3>Spanish-speaking callers?</h3><p>Covered. We answer in the language the caller speaks.</p></div>
+</div>
+</section>
+
+<footer><b class="serif">WINSLOW</b><span>winslowcalls.com · Launching soon · Log shown is a sample</span></footer>
+</div>
+
+</body>
+</html>
